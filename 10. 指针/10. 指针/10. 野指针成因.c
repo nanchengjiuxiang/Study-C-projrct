@@ -39,5 +39,6 @@ int main()
 	printf("%d\n", *pn);  //warning C4172: 返回局部变量的地址或临时 : n
 	*/
 
+
 	return 0;
 }

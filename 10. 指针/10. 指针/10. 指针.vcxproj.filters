@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="10. 野指针成因.c">
+    <ClCompile Include="18. 冒泡排序.c">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
