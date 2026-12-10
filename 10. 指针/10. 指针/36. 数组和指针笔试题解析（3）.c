@@ -26,5 +26,64 @@ int main()
 	// &arr[0] + 1 表示下一个元素的地址
 	printf("%zu\n", sizeof(&arr[0] + 1));   // 8
 
+
+
+
+	printf("%zu\n", strlen(arr));   // 6
+	printf("%zu\n", strlen(arr + 0));   // 6 
+
+	// *arr和arr[1] 传入的是首元素
+	printf("%zu\n", strlen(*arr));   // 程序崩溃
+	printf("%zu\n", strlen(arr[1]));  // 程序崩溃
+
+	printf("%zu\n", strlen(&arr));   // 6
+	printf("%zu\n", strlen(&arr + 1));    // 未知数
+	printf("%zu\n", strlen(&arr[0] + 1));    // 5
+
+
+
+
+	char* p = "abcdef";
+
+	// p 是一个首字符地址（指针变量）
+	printf("%zu\n", sizeof(p));   // 8
+
+	// p + 1 表示 'b' 的地址
+	printf("%zu\n", sizeof(p + 1));   // 8
+
+	// *p 表示首元素 'a'
+	printf("%zu\n", sizeof(*p));   // 1
+
+	//p[0] = *(p + 0) = 'a' 表示首元素 'a'
+	printf("%zu\n", sizeof(p[0]));   // 1
+
+	// &p 表示指针变量 p 的地址
+	printf("%zu\n", sizeof(&p));   // 8
+
+	// &p + 1 表示 p 地址后一位的地址
+	printf("%zun", sizeof(&p + 1));   // 8
+
+	// &p[0] + 1 表示 'b' 的地址
+	printf("%zu\n", sizeof(&p[0] + 1));   // 8
+
+
+
+
+	printf("%zu\n", strlen(p));   // 6
+
+	// p + 1 表示 'b' 的地址
+	printf("%zu\n", strlen(p + 1));   // 5
+
+	printf("%zu\n", strlen(*p));   // 程序崩溃
+	printf("%zu", strlen(p[0]));   // 程序崩溃
+
+	// &p 表示 p 的地址
+	printf("%zu\n", strlen(&p));   // 未知数
+	printf("%zu\n", strlen(&p + 1));   // 未知数
+
+	// &p[0] + 1 表示 'b' 的地址
+	printf("%zu\n", strlen(&p[0] + 1));   // 5
+
+
 	return 0;
 }
